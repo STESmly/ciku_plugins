@@ -104,10 +104,10 @@
     },
     "_community_id": "40cec49c7a2d43c7ba3c008398862386",
     "upload_date": "2026-12-13 11:13:01",
-    "version": "1.0.0",
-    "update_date": "2026-12-13 11:13:01",
+    "version": "1.0.1",
+    "update_date": "2026-12-13 11:13:48",
     "tag": "新引擎",
-    "description": "绝区零相关功能实现，从扫码绑定到角色图鉴，单角色练度，以及抽卡记录的活",
+    "description": "绝区零相关功能实现，从扫码绑定到角色图鉴，单角色练度，以及抽卡记录",
     "contact": "",
     "downloads": 0,
     "ratings": {}
